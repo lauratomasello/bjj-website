@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The benefits of training Brazilian Jiu-Jitsu, and how to recover well.">
+  <title>Benefits and Recovery | Brazilian Jiu-Jitsu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="attire.html">Attire &amp; Ranking</a>
+      <a href="benefits.html">Benefits &amp; Recovery</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>BENEFITS &amp; RECOVERY</h1>
+
+    <section>
+      <p>There are numerous benefits of training Brazilian Jiu-Jitsu. One of the largest benefits is overall physical safety. This Art equips you with techniques and experiences that you can apply in the real-world. It also gives you confidence unlike anything else. You will walk into rooms feeling significantly more comfortable and confident.</p>
+      <p>It also has many health benefits. Moving your body in any way improves health. BJJ improves cardiovascular endurance, muscle appearance, strength, mobility, and more. It can be taxing on your joints, so making sure to include a proper warmup and stretches is very important.</p>
+      <p>The biggest and best benefit (in my opinion) is the family and community that you become a part of when training the Art. It is a truly wonderful experience. You all have each other’s backs and are there for each other. Hanging out before and after training can be so much fun. The community is truly amazing.</p>
+      <p>Because BJJ can be incredibly taxing on the body, it is crucial to recover properly if you want to sustain training and continue making progress. When you first start out, it is very important to start slowly. Begin by training 1-2 times a week. You will most likely be extremely sore due to the unique workout you will get from it. Once your body adjusts to it, you can increase frequency and duration.</p>
+      <p>Schedule designated rest days, and don’t be afraid to skip a day if your body can’t handle the exhaustion. Getting adequate sleep is also a huge factor of recovery, as well as eating enough food and drinking plenty of fluids. Adding electrolytes to your drink is a great way to ensure proper hydration.</p>
+    </section>
+
+    <h2>SUMMARY</h2>
+    <p>Overall, training BJJ is an incredible experience and has many benefits that apply in the real world. I believe that everyone should train and experience this for at least a portion of their life.</p>
+  </main>
+
+  <footer>
+    <p>&copy;2026 Laura Tomasello</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll("nav a").forEach(function (link) {
+      if (link.getAttribute("href") === location.pathname.split("/").pop() ||
+          (link.getAttribute("href") === "index.html" && location.pathname.split("/").pop() === "")) {
+        link.setAttribute("aria-current", "page");
+      }
+    });
+  </script>
+</body>
+</html>

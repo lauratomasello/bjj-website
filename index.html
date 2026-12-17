@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An introduction to Brazilian Jiu-Jitsu: what it is, where it came from, and why it matters.">
+  <title>Introduction to Brazilian Jiu-Jitsu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="attire.html">Attire &amp; Ranking</a>
+      <a href="benefits.html">Benefits &amp; Recovery</a>
+    </nav>
+  </header>
+
+
+  <main>
+    <h1>INTRODUCTION TO BRAZILIAN JIU-JITSU</h1>
+    <p>Brazilian Jiu-Jitsu was developed in Brazil around 1925. The Gracie Brothers were the founders of the Martial Art. It came from another Art; Judo, which originated in Japan. BJJ was designed so the smaller opponent can dominate in a fight and have a winning chance. It focuses on precise technique, leverage, and timing, instead of pure strength and force. By using proper technique, the smaller opponent is capable of submitting the other (larger) opponent or at least escape safely.</p>
+    <label>Learn more about BJJ
+  <select>
+    <option value="" selected disabled>Choose a website</option>
+    <option value="https://en.wikipedia.org/wiki/Brazilian_jiu-jitsu">Wikipedia: Brazilian Jiu-Jitsu</option>
+    <option value="https://www.graciemag.com/history-of-bjj/">Graciemag: A Brief History of BJJ</option>
+    <option value="https://graciebarra.com/gb-news/history-of-gracie-barra">Gracie Barra: Our History</option>
+    <option value="https://bjjheroes.com/">BJJ Heroes</option>
+    <option value="https://ibjjf.com/">IBJJF: International Brazilian Jiu-Jitsu Federation</option>
+  </select>
+</label>
+  </main>
+
+  <footer>
+    <p>&copy;2026 Laura Tomasello</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll("nav a").forEach(function (link) {
+      if (link.getAttribute("href") === location.pathname.split("/").pop() ||
+          (link.getAttribute("href") === "index.html" && location.pathname.split("/").pop() === "")) {
+        link.setAttribute("aria-current", "page");
+      }
+    });
+  </script>
+</body>
+</html>

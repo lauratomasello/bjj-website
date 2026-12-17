@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Brazilian Jiu-Jitsu attire and the belt ranking system.">
+  <title>Attire and Ranking | Brazilian Jiu-Jitsu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="attire.html">Attire &amp; Ranking</a>
+      <a href="benefits.html">Benefits &amp; Recovery</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>ATTIRE AND RANKING</h1>
+    <img src="assets/images/attire.jpg" alt="Brazilian Jiu-Jitsu practitioners wearing traditional gis and belts">
+    <p>Traditional BJJ is practiced wearing a GI. However, there is also No-Gi Jiu-Jitsu as well. BJJ uses a belt ranking system. There are five different colored belts, ranked from least to most experienced: white, blue, purple, brown, and black. On each belt, you have the potential to earn up to 4 stripes. This signifies your growing technique and experience.</p>
+  </main>
+
+  <footer>
+    <p>&copy;2026 Laura Tomasello</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll("nav a").forEach(function (link) {
+      if (link.getAttribute("href") === location.pathname.split("/").pop() ||
+          (link.getAttribute("href") === "index.html" && location.pathname.split("/").pop() === "")) {
+        link.setAttribute("aria-current", "page");
+      }
+    });
+  </script>
+</body>
+</html>
